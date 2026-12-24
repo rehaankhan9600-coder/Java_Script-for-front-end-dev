@@ -17,4 +17,4 @@ console.log(power(2, 5)); // 32
 
 // Function with a condition
 const isEven = (n) => n % 2 === 0;
-console.log(isEven(7)); // false
+console.log(isEven(7)); // falsegit
